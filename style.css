@@ -1,0 +1,205 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+    background: linear-gradient(135deg, #dbe4ff 0%, #e0d4ff 50%, #f0e9ff 100%);
+
+    background-image: 
+        linear-gradient(135deg, #dbe4ff 0%, #e0d4ff 50%, #f0e9ff 100%),
+        url("https://www.transparenttextures.com/patterns/noise.png");
+
+    background-repeat: repeat;
+    background-size: cover;
+
+    padding: 20px;
+}
+
+.header-text {
+    text-align: center;
+    font-size: 2.3em;
+    font-weight: bold;
+    color: #4a4a4a;
+    margin-bottom: 25px;
+}
+
+.main-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.top-left-section {
+    flex: 1;
+    min-width: 300px;
+}
+
+.parking-status {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.parking-status h2 {
+    font-size: 1.6em;
+    margin-bottom: 18px;
+    color: #444;
+}
+
+.status-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.status-item {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #444;
+}
+
+.status-item span {
+    color: #6a5acd;
+    font-size: 1.4em;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 18px;
+    background: #ddd;
+    border-radius: 12px;
+    overflow: hidden;
+    margin: 12px 0;
+}
+
+.progress-fill {
+    height: 100%;
+    background: #6a5acd;
+    width: 0%;
+    transition: 0.4s ease-in-out;
+}
+
+#statusText {
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+#statusDescription {
+    font-size: 0.95em;
+    margin-top: 5px;
+    color: #666;
+}
+
+.top-right-section {
+    flex: 1;
+    min-width: 300px;
+}
+
+.temperature-section {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.temperature-section h2 {
+    font-size: 1.6em;
+    margin-bottom: 15px;
+    color: #444;
+}
+
+.temperature-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.temp-box {
+    font-size: 3em;
+    font-weight: bold;
+    color: #ff5722; /* Warna suhu */
+    background: #ffe7df;
+    padding: 15px 25px;
+    border-radius: 15px;
+}
+
+.status {
+    padding: 10px 18px;
+    border-radius: 12px;
+    font-size: 1.1em;
+    font-weight: bold;
+    color: white;
+}
+
+.status.normal {
+    background: #4caf50;
+}
+
+.status.hot {
+    background: #e53935;
+}
+
+.status.cold {
+    background: #1e88e5;
+}
+
+.humidity-text,
+.last-update {
+    margin-top: 12px;
+    font-size: 0.95em;
+    color: #555;
+}
+
+.menu-container {
+    margin-top: 30px;
+}
+
+.menu-section {
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.menu-section h2 {
+    font-size: 1.6em;
+    margin-bottom: 20px;
+    color: #444;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+.menu-item {
+    background: #fafafa;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    transition: 0.3s;
+    border: 1px solid #ddd;
+}
+
+.menu-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.menu-icon {
+    font-size: 3em;
+    margin-bottom: 10px;
+}
+
+.menu-price {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #6a5acd;
+}

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IoT Parking Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-database.js"></script>
+
+  <script>
+    const firebaseConfig = {
+      apiKey: "AIzaSyADpOhsbmw84QXiSgQTd2D6dwH6ejC5n6o",
+      authDomain: "resto-iot.firebaseapp.com",
+      databaseURL: "https://resto-iot-default-rtdb.asia-southeast1.firebasedatabase.app",
+      projectId: "resto-iot",
+      storageBucket: "resto-iot.firebasestorage.app",
+      messagingSenderId: "676369459954",
+      appId: "1:676369459954:web:c2df0b07410c73bdedfe6b",
+      measurementId: "G-ZG1GMHXPVB"
+    };
+
+    firebase.initializeApp(firebaseConfig);
+    const db = firebase.database();
+  </script>
+</head>
+
+<body>
+  <h1 class="header-text">IoT Restoran Dashboard</h1>
+
+  <div class="main-container">
+    <div class="top-left-section">
+      <section class="parking-status">
+        <h2>Status Parkir</h2>
+        <div class="status-info">
+          <div class="status-item">
+            <span id="availableSpots">5</span> Tersedia
+          </div>
+          <div class="status-item">
+            <span id="occupiedSpots">0</span> Terisi
+          </div>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" id="capacityFill"></div>
+        </div>
+        <p class="status-text" id="statusText">Status: Normal</p>
+        <p class="status-description" id="statusDescription">
+          Kapasitas parkir masih mencukupi.
+        </p>
+      </section>
+    </div>
+
+    <div class="top-right-section">
+      <section class="temperature-section">
+        <h2>Suhu Ruangan</h2>
+        <div class="temperature-info">
+          <div class="temp-box">
+            <span id="temperature">25</span>°C
+          </div>
+          <div class="status" id="tempStatus">Normal</div>
+        </div>
+        <p class="humidity-text">Kelembapan: <span id="humidity">60%</span></p>
+        <p class="last-update">Update: <span id="lastUpdate">-</span></p>
+      </section>
+    </div>
+  </div>
+
+  <!-- Menu Section (New) -->
+  <div class="menu-container">
+    <section class="menu-section">
+      <h2>📋 Menu Restoran</h2>
+      <div class="menu-grid">
+        <div class="menu-item">
+          <div class="menu-icon">🍛</div>
+          <h3>Nasi Goreng</h3>
+          <p class="menu-price">Rp 25.000</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-icon">🍜</div>
+          <h3>Mie Ayam</h3>
+          <p class="menu-price">Rp 20.000</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-icon">🍗</div>
+          <h3>Ayam Goreng</h3>
+          <p class="menu-price">Rp 30.000</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-icon">🥤</div>
+          <h3>Es Teh Manis</h3>
+          <p class="menu-price">Rp 5.000</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-icon">🍲</div>
+          <h3>Soto Ayam</h3>
+          <p class="menu-price">Rp 22.000</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-icon">🍕</div>
+          <h3>Pizza</h3>
+          <p class="menu-price">Rp 45.000</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-icon">☕</div>
+          <h3>Kopi</h3>
+          <p class="menu-price">Rp 15.000</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-icon">🍰</div>
+          <h3>Cake</h3>
+          <p class="menu-price">Rp 35.000</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
